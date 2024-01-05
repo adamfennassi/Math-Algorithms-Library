@@ -38,7 +38,6 @@ def check_input(input):
         exit(84)
     return ma
 
-#nb_val -> tab[0], a -> tab[1], h -> tab[2], sd -> tab[3]
 def my_calcul(tab, ma):
     total = tab[1] * tab[0]
     temp = (tab[3] * tab[3] + tab[1] * tab[1]) * tab[0]
